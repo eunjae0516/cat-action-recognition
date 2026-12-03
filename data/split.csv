@@ -1,0 +1,5 @@
+video,split
+cat_sit_01,train
+cat_lying_01,train
+cat_sit_02,test
+cat_lying_02,test

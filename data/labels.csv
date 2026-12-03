@@ -1,0 +1,5 @@
+video,label,cat,frames,description
+cat_sit_01,sit_down,A,100,side view; standing then sitting down
+cat_sit_02,sit_down,A,68,side view; standing then sitting down (person's legs visible)
+cat_lying_01,lying,A,240,top-down view; lying (first 8 s only); low keypoint quality
+cat_lying_02,lying,B,203,eye-level view; curled lying
