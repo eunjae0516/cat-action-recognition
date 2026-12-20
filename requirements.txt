@@ -1,0 +1,9 @@
+# 학습 / 평가 / 예측 / 3D 시각화 환경 (Python 3.10.21에서 실행 확인)
+# scripts/ 전체 (p2~p9, features, make_labels, visualize_viser, plot_experiment_progress)
+# 버전은 실제로 실행한 conda 환경(cau_AIML)에서 확인한 값이다.
+numpy==1.26.4
+scipy==1.15.3
+torch==2.14.0
+matplotlib==3.10.9
+viser==1.1.1   # visualize_viser.py에서만 사용
+opencv-contrib-python==4.11.0.86   # p9_demo_video.py(데모 영상)에서만 사용. cv2를 쓴다

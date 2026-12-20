@@ -1,0 +1,151 @@
+{
+  "mode": "final",
+  "experiment": "xyz",
+  "feature_groups": [
+    "xyz"
+  ],
+  "features_per_frame": 78,
+  "seed": 43,
+  "classes": [
+    "walking",
+    "fast_walking",
+    "sit_down",
+    "stand_up",
+    "head_nod"
+  ],
+  "train_windows": 112,
+  "final_train_acc": 1.0,
+  "class_weight": "none",
+  "test": {
+    "overall": {
+      "n": 12,
+      "accuracy": 0.9166666666666666,
+      "macro_f1": 0.9151515151515153,
+      "per_class": {
+        "walking": {
+          "precision": 0.8333,
+          "recall": 1.0,
+          "f1": 0.9091,
+          "support": 5
+        },
+        "fast_walking": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 2
+        },
+        "sit_down": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "stand_up": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "head_nod": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 3
+        }
+      },
+      "confusion_matrix_rows_true_cols_pred": [
+        [
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      ]
+    },
+    "accuracy_by_source": {
+      "real": 1.0,
+      "reversed": 1.0,
+      "sped_up": 0.5
+    },
+    "accuracy_by_cat": {
+      "A": 0.9166666666666666
+    },
+    "pair_confusion_rate": {
+      "sit_down<->stand_up": 0.0,
+      "walking<->fast_walking": 0.14285714285714285
+    },
+    "most_confused_pair": {
+      "true": "fast_walking",
+      "predicted": "walking",
+      "count": 1,
+      "rate_of_true_class": 0.5
+    },
+    "video_level_accuracy": 1.0,
+    "video_level": {
+      "catA_head_down_left_1 (real)": {
+        "true": "head_nod",
+        "fold": "",
+        "predicted": "head_nod",
+        "confidence": 0.9952,
+        "correct": true
+      },
+      "catA_sit_right_3 (real)": {
+        "true": "sit_down",
+        "fold": "",
+        "predicted": "sit_down",
+        "confidence": 0.9999,
+        "correct": true
+      },
+      "catA_sit_right_3 (reversed)": {
+        "true": "stand_up",
+        "fold": "",
+        "predicted": "stand_up",
+        "confidence": 0.9993,
+        "correct": true
+      },
+      "catA_walk_right_1 (real)": {
+        "true": "walking",
+        "fold": "",
+        "predicted": "walking",
+        "confidence": 0.9886,
+        "correct": true
+      },
+      "catA_walk_right_1 (sped_up)": {
+        "true": "fast_walking",
+        "fold": "",
+        "predicted": "fast_walking",
+        "confidence": 0.5058,
+        "correct": true
+      }
+    }
+  }
+}

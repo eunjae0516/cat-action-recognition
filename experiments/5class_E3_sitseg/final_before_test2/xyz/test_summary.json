@@ -1,0 +1,31 @@
+{
+  "experiment": "xyz",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "train_windows": 112,
+  "test_acc_mean": 0.9833333333333332,
+  "test_acc_std": 0.03333333333333335,
+  "test_macro_f1_mean": 0.983030303030303,
+  "test_macro_f1_std": 0.033939393939393894,
+  "test_video_acc_mean": 1.0,
+  "test_video_acc_std": 0.0,
+  "test_acc_real_mean": 1.0,
+  "test_acc_real_std": 0.0,
+  "test_acc_reversed_mean": 1.0,
+  "test_acc_reversed_std": 0.0,
+  "test_acc_sped_up_mean": 0.9,
+  "test_acc_sped_up_std": 0.20000000000000004,
+  "test_acc_catA_mean": 0.9833333333333332,
+  "test_acc_catA_std": 0.03333333333333335,
+  "test_acc_catB_mean": null,
+  "test_acc_catB_std": null,
+  "test_confusion_sit_down<->stand_up_mean": 0.0,
+  "test_confusion_sit_down<->stand_up_std": 0.0,
+  "test_confusion_walking<->fast_walking_mean": 0.02857142857142857,
+  "test_confusion_walking<->fast_walking_std": 0.05714285714285714
+}

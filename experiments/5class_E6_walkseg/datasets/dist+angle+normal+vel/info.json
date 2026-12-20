@@ -1,0 +1,72 @@
+{
+  "experiment": "dist+angle+normal+vel",
+  "feature_groups": [
+    "dist",
+    "angle",
+    "normal",
+    "vel"
+  ],
+  "features_per_frame": 22,
+  "feature_names": [
+    "dist_3_5",
+    "dist_4_6",
+    "dist_24_3",
+    "dist_24_4",
+    "dist_10_5",
+    "dist_11_6",
+    "angle_10_16_5",
+    "angle_11_17_6",
+    "angle_8_14_3",
+    "angle_9_15_4",
+    "angle_24_18_7",
+    "normal_12_13_7_x",
+    "normal_12_13_7_y",
+    "normal_12_13_7_z",
+    "normal_20_21_24_x",
+    "normal_20_21_24_y",
+    "normal_20_21_24_z",
+    "head_height",
+    "hip_height",
+    "head_height_vel",
+    "hip_height_vel",
+    "paw_speed"
+  ],
+  "seq_length": 30,
+  "stride": 15,
+  "reverse": true,
+  "reverse_map": {
+    "sit_down": "stand_up"
+  },
+  "speed_map": {
+    "walking": "fast_walking"
+  },
+  "speed_factor": 2.0,
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "windows_per_class": {
+    "trainval": {
+      "walking": 29,
+      "fast_walking": 7,
+      "sit_down": 12,
+      "stand_up": 12,
+      "head_nod": 36
+    },
+    "test": {
+      "walking": 4,
+      "fast_walking": 1,
+      "sit_down": 1,
+      "stand_up": 1,
+      "head_nod": 3
+    }
+  }
+}

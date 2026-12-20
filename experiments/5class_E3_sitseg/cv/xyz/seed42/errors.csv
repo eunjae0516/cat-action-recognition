@@ -1,0 +1,13 @@
+video,source,cat,fold,orig_frame_start,orig_frame_end,true,predicted,confidence,prob_true_class
+catA_walk_left_2,sped_up,A,7,3,61,fast_walking,walking,0.9952,0.0048
+catA_walk_left_5,sped_up,A,1,30,88,fast_walking,walking,0.9853,0.0146
+catA_walk_right_2,sped_up,A,6,0,58,fast_walking,walking,0.9921,0.0078
+catA_walk_right_2,sped_up,A,6,30,88,fast_walking,walking,0.9566,0.0432
+catA_walk_right_3,sped_up,A,0,0,58,fast_walking,walking,0.9814,0.0115
+catA_walk_right_3,sped_up,A,0,30,88,fast_walking,walking,0.9846,0.013
+catA_walk_right_3,sped_up,A,0,60,118,fast_walking,walking,0.6929,0.3054
+catA_walk_right_4,sped_up,A,9,0,58,fast_walking,walking,0.9194,0.0803
+catA_walk_right_6,sped_up,A,2,39,97,fast_walking,walking,0.9802,0.0196
+catA_sit_left_2,real,A,4,20,49,sit_down,head_nod,0.9958,0.0038
+catA_sit_left_1,reversed,A,2,36,65,stand_up,sit_down,0.5267,0.4574
+catA_sit_left_2,reversed,A,4,21,50,stand_up,head_nod,0.9757,0.0241

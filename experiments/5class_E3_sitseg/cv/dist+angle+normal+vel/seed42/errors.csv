@@ -1,0 +1,6 @@
+video,source,cat,fold,orig_frame_start,orig_frame_end,true,predicted,confidence,prob_true_class
+catA_walk_right_6,sped_up,A,2,39,97,fast_walking,walking,0.958,0.0419
+catB_head_down_right_1,real,B,3,0,29,head_nod,sit_down,0.5837,0.0194
+catB_head_down_right_1,real,B,3,15,44,head_nod,stand_up,0.9726,0.0105
+catA_sit_left_5,real,A,6,0,29,sit_down,head_nod,0.7034,0.2674
+catA_sit_left_5,reversed,A,6,6,35,stand_up,head_nod,0.6032,0.386

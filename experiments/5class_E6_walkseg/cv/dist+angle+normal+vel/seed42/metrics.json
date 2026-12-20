@@ -1,0 +1,449 @@
+{
+  "mode": "cross_validation",
+  "experiment": "dist+angle+normal+vel",
+  "feature_groups": [
+    "dist",
+    "angle",
+    "normal",
+    "vel"
+  ],
+  "features_per_frame": 22,
+  "input_size": 660,
+  "seed": 42,
+  "folds": 10,
+  "classes": [
+    "walking",
+    "fast_walking",
+    "sit_down",
+    "stand_up",
+    "head_nod"
+  ],
+  "val_windows": 96,
+  "final_train_acc_mean_over_folds": 1.0,
+  "val_acc_by_fold": {
+    "0": 0.9230769230769231,
+    "1": 0.8461538461538461,
+    "2": 1.0,
+    "3": 0.8,
+    "4": 1.0,
+    "5": 1.0,
+    "6": 0.9,
+    "7": 1.0,
+    "8": 0.9,
+    "9": 1.0
+  },
+  "val": {
+    "overall": {
+      "n": 96,
+      "accuracy": 0.9270833333333334,
+      "macro_f1": 0.8519169719169719,
+      "per_class": {
+        "walking": {
+          "precision": 0.8529,
+          "recall": 1.0,
+          "f1": 0.9206,
+          "support": 29
+        },
+        "fast_walking": {
+          "precision": 1.0,
+          "recall": 0.2857,
+          "f1": 0.4444,
+          "support": 7
+        },
+        "sit_down": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 12
+        },
+        "stand_up": {
+          "precision": 0.8571,
+          "recall": 1.0,
+          "f1": 0.9231,
+          "support": 12
+        },
+        "head_nod": {
+          "precision": 1.0,
+          "recall": 0.9444,
+          "f1": 0.9714,
+          "support": 36
+        }
+      },
+      "confusion_matrix_rows_true_cols_pred": [
+        [
+          29,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          34
+        ]
+      ]
+    },
+    "accuracy_by_source": {
+      "real": 0.974025974025974,
+      "reversed": 1.0,
+      "sped_up": 0.2857142857142857
+    },
+    "accuracy_by_cat": {
+      "A": 0.9390243902439024,
+      "B": 0.8571428571428571
+    },
+    "pair_confusion_rate": {
+      "sit_down<->stand_up": 0.0,
+      "walking<->fast_walking": 0.1388888888888889
+    },
+    "most_confused_pair": {
+      "true": "fast_walking",
+      "predicted": "walking",
+      "count": 5,
+      "rate_of_true_class": 0.7143
+    },
+    "video_level_accuracy": 0.9090909090909091,
+    "video_level": {
+      "catA_head_down_left_2 (real)": {
+        "true": "head_nod",
+        "fold": "6",
+        "predicted": "head_nod",
+        "confidence": 0.8895,
+        "correct": true
+      },
+      "catA_head_down_left_3 (real)": {
+        "true": "head_nod",
+        "fold": "8",
+        "predicted": "head_nod",
+        "confidence": 0.9994,
+        "correct": true
+      },
+      "catA_head_down_left_4 (real)": {
+        "true": "head_nod",
+        "fold": "2",
+        "predicted": "head_nod",
+        "confidence": 0.9981,
+        "correct": true
+      },
+      "catA_head_down_right_1 (real)": {
+        "true": "head_nod",
+        "fold": "5",
+        "predicted": "head_nod",
+        "confidence": 0.9987,
+        "correct": true
+      },
+      "catA_head_down_right_2 (real)": {
+        "true": "head_nod",
+        "fold": "7",
+        "predicted": "head_nod",
+        "confidence": 0.9994,
+        "correct": true
+      },
+      "catA_head_down_right_3 (real)": {
+        "true": "head_nod",
+        "fold": "9",
+        "predicted": "head_nod",
+        "confidence": 1.0,
+        "correct": true
+      },
+      "catA_head_down_right_4 (real)": {
+        "true": "head_nod",
+        "fold": "4",
+        "predicted": "head_nod",
+        "confidence": 0.994,
+        "correct": true
+      },
+      "catA_head_down_right_5 (real)": {
+        "true": "head_nod",
+        "fold": "0",
+        "predicted": "head_nod",
+        "confidence": 0.9994,
+        "correct": true
+      },
+      "catA_sit_left_1 (real)": {
+        "true": "sit_down",
+        "fold": "2",
+        "predicted": "sit_down",
+        "confidence": 0.9945,
+        "correct": true
+      },
+      "catA_sit_left_1 (reversed)": {
+        "true": "stand_up",
+        "fold": "2",
+        "predicted": "stand_up",
+        "confidence": 0.9356,
+        "correct": true
+      },
+      "catA_sit_left_2 (real)": {
+        "true": "sit_down",
+        "fold": "4",
+        "predicted": "sit_down",
+        "confidence": 0.9849,
+        "correct": true
+      },
+      "catA_sit_left_2 (reversed)": {
+        "true": "stand_up",
+        "fold": "4",
+        "predicted": "stand_up",
+        "confidence": 0.9975,
+        "correct": true
+      },
+      "catA_sit_left_3 (real)": {
+        "true": "sit_down",
+        "fold": "8",
+        "predicted": "sit_down",
+        "confidence": 0.9401,
+        "correct": true
+      },
+      "catA_sit_left_3 (reversed)": {
+        "true": "stand_up",
+        "fold": "8",
+        "predicted": "stand_up",
+        "confidence": 0.792,
+        "correct": true
+      },
+      "catA_sit_left_4 (real)": {
+        "true": "sit_down",
+        "fold": "0",
+        "predicted": "sit_down",
+        "confidence": 0.9994,
+        "correct": true
+      },
+      "catA_sit_left_4 (reversed)": {
+        "true": "stand_up",
+        "fold": "0",
+        "predicted": "stand_up",
+        "confidence": 0.9985,
+        "correct": true
+      },
+      "catA_sit_left_5 (real)": {
+        "true": "sit_down",
+        "fold": "6",
+        "predicted": "sit_down",
+        "confidence": 0.6554,
+        "correct": true
+      },
+      "catA_sit_left_5 (reversed)": {
+        "true": "stand_up",
+        "fold": "6",
+        "predicted": "stand_up",
+        "confidence": 0.6536,
+        "correct": true
+      },
+      "catA_sit_right_1 (real)": {
+        "true": "sit_down",
+        "fold": "7",
+        "predicted": "sit_down",
+        "confidence": 0.999,
+        "correct": true
+      },
+      "catA_sit_right_1 (reversed)": {
+        "true": "stand_up",
+        "fold": "7",
+        "predicted": "stand_up",
+        "confidence": 1.0,
+        "correct": true
+      },
+      "catA_sit_right_2 (real)": {
+        "true": "sit_down",
+        "fold": "9",
+        "predicted": "sit_down",
+        "confidence": 0.9999,
+        "correct": true
+      },
+      "catA_sit_right_2 (reversed)": {
+        "true": "stand_up",
+        "fold": "9",
+        "predicted": "stand_up",
+        "confidence": 0.9481,
+        "correct": true
+      },
+      "catA_sit_right_4 (real)": {
+        "true": "sit_down",
+        "fold": "5",
+        "predicted": "sit_down",
+        "confidence": 0.7974,
+        "correct": true
+      },
+      "catA_sit_right_4 (reversed)": {
+        "true": "stand_up",
+        "fold": "5",
+        "predicted": "stand_up",
+        "confidence": 0.8768,
+        "correct": true
+      },
+      "catA_walk_left_1 (real)": {
+        "true": "walking",
+        "fold": "5",
+        "predicted": "walking",
+        "confidence": 0.9979,
+        "correct": true
+      },
+      "catA_walk_left_2 (real)": {
+        "true": "walking",
+        "fold": "7",
+        "predicted": "walking",
+        "confidence": 1.0,
+        "correct": true
+      },
+      "catA_walk_left_3 (real)": {
+        "true": "walking",
+        "fold": "3",
+        "predicted": "walking",
+        "confidence": 0.9603,
+        "correct": true
+      },
+      "catA_walk_left_5 (real)": {
+        "true": "walking",
+        "fold": "1",
+        "predicted": "walking",
+        "confidence": 0.9991,
+        "correct": true
+      },
+      "catA_walk_left_5 (sped_up)": {
+        "true": "fast_walking",
+        "fold": "1",
+        "predicted": "walking",
+        "confidence": 0.765,
+        "correct": false
+      },
+      "catA_walk_right_2 (real)": {
+        "true": "walking",
+        "fold": "6",
+        "predicted": "walking",
+        "confidence": 0.9618,
+        "correct": true
+      },
+      "catA_walk_right_2 (sped_up)": {
+        "true": "fast_walking",
+        "fold": "6",
+        "predicted": "walking",
+        "confidence": 0.8847,
+        "correct": false
+      },
+      "catA_walk_right_3 (real)": {
+        "true": "walking",
+        "fold": "0",
+        "predicted": "walking",
+        "confidence": 0.9872,
+        "correct": true
+      },
+      "catA_walk_right_3 (sped_up)": {
+        "true": "fast_walking",
+        "fold": "0",
+        "predicted": "walking",
+        "confidence": 0.6572,
+        "correct": false
+      },
+      "catA_walk_right_4 (real)": {
+        "true": "walking",
+        "fold": "9",
+        "predicted": "walking",
+        "confidence": 0.9955,
+        "correct": true
+      },
+      "catA_walk_right_5 (real)": {
+        "true": "walking",
+        "fold": "8",
+        "predicted": "walking",
+        "confidence": 0.9999,
+        "correct": true
+      },
+      "catA_walk_right_5 (sped_up)": {
+        "true": "fast_walking",
+        "fold": "8",
+        "predicted": "walking",
+        "confidence": 0.9738,
+        "correct": false
+      },
+      "catA_walk_right_6 (real)": {
+        "true": "walking",
+        "fold": "2",
+        "predicted": "walking",
+        "confidence": 0.9816,
+        "correct": true
+      },
+      "catA_walk_right_6 (sped_up)": {
+        "true": "fast_walking",
+        "fold": "2",
+        "predicted": "fast_walking",
+        "confidence": 0.992,
+        "correct": true
+      },
+      "catB_head_down_left_1 (real)": {
+        "true": "head_nod",
+        "fold": "1",
+        "predicted": "head_nod",
+        "confidence": 0.9927,
+        "correct": true
+      },
+      "catB_head_down_right_1 (real)": {
+        "true": "head_nod",
+        "fold": "3",
+        "predicted": "head_nod",
+        "confidence": 0.7933,
+        "correct": true
+      },
+      "catB_sit_right_1 (real)": {
+        "true": "sit_down",
+        "fold": "3",
+        "predicted": "sit_down",
+        "confidence": 0.9921,
+        "correct": true
+      },
+      "catB_sit_right_1 (reversed)": {
+        "true": "stand_up",
+        "fold": "3",
+        "predicted": "stand_up",
+        "confidence": 0.9954,
+        "correct": true
+      },
+      "catB_sit_right_2 (real)": {
+        "true": "sit_down",
+        "fold": "1",
+        "predicted": "sit_down",
+        "confidence": 0.9951,
+        "correct": true
+      },
+      "catB_sit_right_2 (reversed)": {
+        "true": "stand_up",
+        "fold": "1",
+        "predicted": "stand_up",
+        "confidence": 0.9993,
+        "correct": true
+      }
+    }
+  },
+  "settings": {
+    "epochs": 30,
+    "batch_size": 16,
+    "lr": 0.001,
+    "standardization": "z-score, training-fold statistics only",
+    "model": "last epoch (no selection on validation)",
+    "class_weight": "none"
+  }
+}

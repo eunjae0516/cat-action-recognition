@@ -1,0 +1,41 @@
+# 원본 고양이 영상과, 원본 영상 위에 관절을 그린 시각화 영상은 올리지 않는다
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+extraction/videos/*
+!extraction/videos/README.md
+
+# 관절 추출 원본 출력 (DLC h5/json, 라벨 영상, 잘라 낸 영상)
+extraction/outputs/
+extraction/outputs_colab/
+*.h5
+
+# 사전 학습 가중치 (처음 실행할 때 Hugging Face에서 자동으로 받는다)
+*.pt
+*.ckpt
+.cache/
+huggingface/
+
+# 가상환경, 캐시, 노트북 임시 파일
+.venv/
+venv/
+env/
+catenv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 비밀 정보
+.env
+*.key
+secrets*
+
+# 데모 영상 출력 (원본 고양이 영상이 들어 있다)
+demo_output/
+report_output/
+
+# 개인 공부용 문서 (공개 저장소에 올리지 않는다)
+docs/exam_study_notes.md
+docs/project_history_full.md

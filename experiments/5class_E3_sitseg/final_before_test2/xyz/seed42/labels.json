@@ -1,0 +1,7 @@
+{
+  "walking": 0,
+  "fast_walking": 1,
+  "sit_down": 2,
+  "stand_up": 3,
+  "head_nod": 4
+}

@@ -1,0 +1,18 @@
+# 관절 추출 환경 (Python 3.10.22에서 실행 확인) - extraction/ 폴더
+# 학습 환경과 torch/numpy 버전이 달라서 별도 환경으로 분리한다.
+# 버전은 실제로 실행한 conda 환경(cat_pose)에서 확인한 값이다.
+#
+# 로컬 CPU 설치 예:
+#   pip install torch==2.10.0 torchvision==0.25.0 --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements_extract.txt
+# Colab GPU는 extraction/colab_extract_pose.ipynb가 Python 3.10 환경을 따로 만들어 같은 버전을 설치한다.
+# (fmpose3d 0.0.10은 Python 3.13을 지원하지 않는다: Requires-Python <3.13)
+torch==2.10.0
+torchvision==0.25.0
+deeplabcut[modelzoo]==3.0.2
+fmpose3d==0.0.10
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+tables==3.10.1
+opencv-python-headless==5.1.0.95

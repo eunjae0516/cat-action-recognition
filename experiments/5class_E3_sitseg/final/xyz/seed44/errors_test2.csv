@@ -1,0 +1,12 @@
+video,source,cat,fold,orig_frame_start,orig_frame_end,true,predicted,confidence,prob_true_class
+test_catA_walk_left_1,sped_up,A,,0,58,fast_walking,walking,0.9929,0.0071
+test_catA_walk_left_1,sped_up,A,,30,88,fast_walking,walking,0.6098,0.3898
+test_catA_walk_left_1,sped_up,A,,60,118,fast_walking,walking,0.5793,0.4204
+test_catA_walk_right_1,sped_up,A,,0,58,fast_walking,walking,0.969,0.0307
+test_catA_walk_right_2,sped_up,A,,0,58,fast_walking,walking,0.9301,0.0696
+test_catA_walk_right_2,sped_up,A,,30,88,fast_walking,walking,0.9613,0.0386
+test_catA_walk_right_2,sped_up,A,,90,148,fast_walking,walking,0.9784,0.0215
+test_catA_sit_right_2,real,A,,75,104,sit_down,head_nod,0.9983,0.0012
+test_catA_sit_left_1,reversed,A,,61,90,stand_up,head_nod,0.6207,0.379
+test_catA_sit_right_2,reversed,A,,76,105,stand_up,head_nod,0.9903,0.0096
+test_catA_walk_right_2,real,A,,0,29,walking,fast_walking,0.8061,0.1928

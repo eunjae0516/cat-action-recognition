@@ -1,0 +1,2 @@
+video,source,cat,fold,orig_frame_start,orig_frame_end,true,predicted,confidence,prob_true_class
+catA_walk_right_1,sped_up,A,,0,58,fast_walking,walking,0.7311,0.2688

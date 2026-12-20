@@ -1,0 +1,388 @@
+{
+  "mode": "final",
+  "experiment": "xyz",
+  "feature_groups": [
+    "xyz"
+  ],
+  "features_per_frame": 78,
+  "seed": 43,
+  "classes": [
+    "walking",
+    "fast_walking",
+    "sit_down",
+    "stand_up",
+    "head_nod"
+  ],
+  "train_windows": 112,
+  "final_train_acc": 1.0,
+  "class_weight": "none",
+  "test": {
+    "overall": {
+      "n": 12,
+      "accuracy": 0.9166666666666666,
+      "macro_f1": 0.9151515151515153,
+      "per_class": {
+        "walking": {
+          "precision": 0.8333,
+          "recall": 1.0,
+          "f1": 0.9091,
+          "support": 5
+        },
+        "fast_walking": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 2
+        },
+        "sit_down": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "stand_up": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "head_nod": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 3
+        }
+      },
+      "confusion_matrix_rows_true_cols_pred": [
+        [
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      ]
+    },
+    "accuracy_by_source": {
+      "real": 1.0,
+      "reversed": 1.0,
+      "sped_up": 0.5
+    },
+    "accuracy_by_cat": {
+      "A": 0.9166666666666666
+    },
+    "pair_confusion_rate": {
+      "sit_down<->stand_up": 0.0,
+      "walking<->fast_walking": 0.14285714285714285
+    },
+    "most_confused_pair": {
+      "true": "fast_walking",
+      "predicted": "walking",
+      "count": 1,
+      "rate_of_true_class": 0.5
+    },
+    "video_level_accuracy": 1.0,
+    "video_level": {
+      "catA_head_down_left_1 (real)": {
+        "true": "head_nod",
+        "fold": "",
+        "predicted": "head_nod",
+        "confidence": 0.9952,
+        "correct": true
+      },
+      "catA_sit_right_3 (real)": {
+        "true": "sit_down",
+        "fold": "",
+        "predicted": "sit_down",
+        "confidence": 0.9999,
+        "correct": true
+      },
+      "catA_sit_right_3 (reversed)": {
+        "true": "stand_up",
+        "fold": "",
+        "predicted": "stand_up",
+        "confidence": 0.9993,
+        "correct": true
+      },
+      "catA_walk_right_1 (real)": {
+        "true": "walking",
+        "fold": "",
+        "predicted": "walking",
+        "confidence": 0.9886,
+        "correct": true
+      },
+      "catA_walk_right_1 (sped_up)": {
+        "true": "fast_walking",
+        "fold": "",
+        "predicted": "fast_walking",
+        "confidence": 0.5058,
+        "correct": true
+      }
+    }
+  },
+  "test2": {
+    "overall": {
+      "n": 55,
+      "accuracy": 0.7636363636363637,
+      "macro_f1": 0.6691306990881458,
+      "per_class": {
+        "walking": {
+          "precision": 0.7037,
+          "recall": 0.95,
+          "f1": 0.8085,
+          "support": 20
+        },
+        "fast_walking": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 8
+        },
+        "sit_down": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571,
+          "support": 8
+        },
+        "stand_up": {
+          "precision": 0.8571,
+          "recall": 0.75,
+          "f1": 0.8,
+          "support": 8
+        },
+        "head_nod": {
+          "precision": 0.7857,
+          "recall": 1.0,
+          "f1": 0.88,
+          "support": 11
+        }
+      },
+      "confusion_matrix_rows_true_cols_pred": [
+        [
+          19,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          11
+        ]
+      ]
+    },
+    "accuracy_by_source": {
+      "real": 0.9230769230769231,
+      "reversed": 0.75,
+      "sped_up": 0.0
+    },
+    "accuracy_by_cat": {
+      "A": 0.7636363636363637
+    },
+    "pair_confusion_rate": {
+      "sit_down<->stand_up": 0.0625,
+      "walking<->fast_walking": 0.32142857142857145
+    },
+    "most_confused_pair": {
+      "true": "fast_walking",
+      "predicted": "walking",
+      "count": 8,
+      "rate_of_true_class": 1.0
+    },
+    "video_level_accuracy": 0.75,
+    "video_level": {
+      "test_catA_head_down_left_1 (real)": {
+        "true": "head_nod",
+        "fold": "",
+        "predicted": "head_nod",
+        "confidence": 0.9993,
+        "correct": true
+      },
+      "test_catA_head_down_right_1 (real)": {
+        "true": "head_nod",
+        "fold": "",
+        "predicted": "head_nod",
+        "confidence": 1.0,
+        "correct": true
+      },
+      "test_catA_sit_left_1 (real)": {
+        "true": "sit_down",
+        "fold": "",
+        "predicted": "sit_down",
+        "confidence": 0.9561,
+        "correct": true
+      },
+      "test_catA_sit_left_1 (reversed)": {
+        "true": "stand_up",
+        "fold": "",
+        "predicted": "stand_up",
+        "confidence": 0.6086,
+        "correct": true
+      },
+      "test_catA_sit_left_2 (real)": {
+        "true": "sit_down",
+        "fold": "",
+        "predicted": "sit_down",
+        "confidence": 0.9762,
+        "correct": true
+      },
+      "test_catA_sit_left_2 (reversed)": {
+        "true": "stand_up",
+        "fold": "",
+        "predicted": "stand_up",
+        "confidence": 0.9402,
+        "correct": true
+      },
+      "test_catA_sit_left_3 (real)": {
+        "true": "sit_down",
+        "fold": "",
+        "predicted": "sit_down",
+        "confidence": 0.9979,
+        "correct": true
+      },
+      "test_catA_sit_left_3 (reversed)": {
+        "true": "stand_up",
+        "fold": "",
+        "predicted": "stand_up",
+        "confidence": 0.997,
+        "correct": true
+      },
+      "test_catA_sit_left_4 (real)": {
+        "true": "sit_down",
+        "fold": "",
+        "predicted": "sit_down",
+        "confidence": 0.9766,
+        "correct": true
+      },
+      "test_catA_sit_left_4 (reversed)": {
+        "true": "stand_up",
+        "fold": "",
+        "predicted": "stand_up",
+        "confidence": 0.9919,
+        "correct": true
+      },
+      "test_catA_sit_right_1 (real)": {
+        "true": "sit_down",
+        "fold": "",
+        "predicted": "stand_up",
+        "confidence": 0.7176,
+        "correct": false
+      },
+      "test_catA_sit_right_1 (reversed)": {
+        "true": "stand_up",
+        "fold": "",
+        "predicted": "stand_up",
+        "confidence": 0.9821,
+        "correct": true
+      },
+      "test_catA_sit_right_2 (real)": {
+        "true": "sit_down",
+        "fold": "",
+        "predicted": "head_nod",
+        "confidence": 0.6051,
+        "correct": false
+      },
+      "test_catA_sit_right_2 (reversed)": {
+        "true": "stand_up",
+        "fold": "",
+        "predicted": "stand_up",
+        "confidence": 0.5084,
+        "correct": true
+      },
+      "test_catA_walk_left_1 (real)": {
+        "true": "walking",
+        "fold": "",
+        "predicted": "walking",
+        "confidence": 0.9951,
+        "correct": true
+      },
+      "test_catA_walk_left_1 (sped_up)": {
+        "true": "fast_walking",
+        "fold": "",
+        "predicted": "walking",
+        "confidence": 0.7562,
+        "correct": false
+      },
+      "test_catA_walk_right_1 (real)": {
+        "true": "walking",
+        "fold": "",
+        "predicted": "walking",
+        "confidence": 0.972,
+        "correct": true
+      },
+      "test_catA_walk_right_1 (sped_up)": {
+        "true": "fast_walking",
+        "fold": "",
+        "predicted": "walking",
+        "confidence": 0.902,
+        "correct": false
+      },
+      "test_catA_walk_right_2 (real)": {
+        "true": "walking",
+        "fold": "",
+        "predicted": "walking",
+        "confidence": 0.9079,
+        "correct": true
+      },
+      "test_catA_walk_right_2 (sped_up)": {
+        "true": "fast_walking",
+        "fold": "",
+        "predicted": "walking",
+        "confidence": 0.9489,
+        "correct": false
+      }
+    }
+  }
+}
