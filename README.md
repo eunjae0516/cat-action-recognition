@@ -201,17 +201,18 @@ python scripts/p7_run_experiments.py --final xyz --out experiments/5class_E3_sit
 - **과적합**: 모든 실험에서 학습 정확도가 1.0이다. 검증 영상이 클래스당 10개뿐이다.
 - **다른 개체**: 최종 모델의 고양이별 검증 정확도는 A 0.967 ± 0.004, B 0.843 ± 0.029 (Baseline은 B 1.000). B window는 14개뿐이고, 틀린 것은 주로 등을 보이는 각도의 catB_head_down_right_1이다.
 - **추출 품질**: 위에서 찍거나 몸이 가려지면 관절 추출이 실패한다 (PoC: 위에서 찍은 영상은 신뢰도 0.5 미만 관절 75%). FMPose3D는 프레임마다 3D를 따로 만들어 떨림이 있다 (3Hz 스무딩으로 약 80~88% 감소).
-- **해결 방안**: 다른 개체·장소 영상 추가(테스트 2로 일부 확인 예정), 실제 달리기·일어서기 촬영, 더 긴 걷기 촬영, 정규화(dropout 등).
+- **해결 방안**: 다른 개체·장소 영상 추가(테스트 2로 장소는 일부 확인), 실제 달리기·일어서기 촬영, 더 긴 걷기 촬영, 정규화(dropout 등).
 
 ## 9. 데모 영상
 
 ```bash
-python scripts/p9_demo_video.py                         # 테스트 1 + 테스트 2 영상, 0.5배속 → demo_output/demo.mp4
+python scripts/p9_demo_video.py                         # 테스트 1 + 테스트 2 영상, 원래 속도 → demo_output/demo.mp4
 python scripts/p9_demo_video.py --splits test2 --slow 1  # 테스트 2만, 원래 속도
 # 제출한 데모 (원래 속도, 약 119초, 클립마다 결과 카드): 테스트 1 영상 3개 + 테스트 2 대표 영상 6개
 python scripts/p9_demo_video.py --videos "catA_walk_right_1,catA_sit_right_3,catA_head_down_left_1,test_catA_walk_left_1,test_catA_walk_right_2,test_catA_sit_left_1,test_catA_sit_right_2,test_catA_head_down_left_1,test_catA_head_down_right_1"
 ```
 - 학습·검증에 쓰지 않은 영상(split = test, test2)만 쓴다. 원본 영상 폴더는 `--video-dir`로 지정한다.
+- 영상 위에 2D 관절 26개와 뼈대를 그린다. DLC 2D 관절 json 폴더는 `--pose2d-dir`로 지정하고, 신뢰도 0.5 미만 관절은 그리지 않는다 (`--no-skeleton`으로 끔).
 - 프레임마다 그 프레임을 가운데로 하는 1초 window로 예측해, 예측 라벨·확신도·5개 클래스 확률 막대를 영상 위에 표시한다.
   초록 = 학습 구간 안 정답, 빨강 = 학습 구간 안 오답, 회색 = 학습 구간 밖(고양이가 화면에 들어오고 나가는 순간 등).
 - `demo_output/demo_frames.csv`(프레임별 예측), `demo_summary.txt`(장면별 요약)로 실패 장면을 찾는다.
